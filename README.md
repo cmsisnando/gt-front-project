@@ -2,7 +2,9 @@
 
 Projeto de Frontend desenvolvido no curso Geracao Tech.
 
-<img src="https://github.com/cmsisnando/gt-front-project/tree/main/docs/gt-front-screenshot.png" height="405px" />
+<div align="center">
+  <img src="https://github.com/cmsisnando/gt-front-project/blob/main/docs/gt-front-screenshot.png" />
+</div>
 
 Disponivel em: [Projeto Frontend](https://gt-front-project-640zgv1tl-cmsisnando64-3948s-projects.vercel.app/)
 
