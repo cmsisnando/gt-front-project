@@ -40,7 +40,9 @@ O projeto estará disponível em:
 ## Scripts Disponíveis
 
 `npm run dev`      # inicia o servidor de desenvolvimento
+
 `npm run build`    # cria build de produção
+
 `npm run preview`  # visualiza build localmente
 
 ## Autora
